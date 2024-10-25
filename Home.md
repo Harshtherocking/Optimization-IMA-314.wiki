@@ -13,10 +13,5 @@
 #### By Harsh 
 - Stochastic Gradient Descent
 - Mini Batch Stochastic Gradient Descent 
-- Quasi Newton Methods
----
-# Quasi Newton Method
-- DFP 
-- BFGS
 
 **Reference** : [secant method](https://people.sc.fsu.edu/~inavon/5420a/qn.pdf)  
